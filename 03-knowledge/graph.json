@@ -1,0 +1,24 @@
+{
+  "nodes": [
+    {
+      "id": "units/persons/henry-ford",
+      "title": "亨利·福特（Henry Ford）",
+      "type": "person"
+    },
+    {
+      "id": "units/works/model-t",
+      "title": "T 型车（Model T）",
+      "type": "work"
+    }
+  ],
+  "edges": [
+    {
+      "subject": "units/persons/henry-ford",
+      "predicate": "creator_of",
+      "object": "units/works/model-t",
+      "label": "创作者",
+      "evidence": "[S1，L88–91]",
+      "fingerprint": "684239ecb0316233"
+    }
+  ]
+}
