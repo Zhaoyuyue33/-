@@ -1,0 +1,13 @@
+{
+  "formal": [
+    {
+      "subject": "units/persons/henry-ford",
+      "predicate": "creator_of",
+      "object": "units/works/model-t",
+      "label": "创作者",
+      "evidence": "[S1，L88–91]",
+      "fingerprint": "684239ecb0316233"
+    }
+  ],
+  "pending": []
+}
