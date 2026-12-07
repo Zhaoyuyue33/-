@@ -1,0 +1,31 @@
+{
+  "count": 2,
+  "items": [
+    {
+      "ku_id": "units/persons/henry-ford",
+      "title": "亨利·福特（Henry Ford）",
+      "type": "person",
+      "sub_type": "industrialist",
+      "role": "subject",
+      "status": "active",
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "world-design-history-ch17"
+      ]
+    },
+    {
+      "ku_id": "units/works/model-t",
+      "title": "T 型车（Model T）",
+      "type": "work",
+      "sub_type": "other",
+      "role": "subject",
+      "status": "active",
+      "evidence_status": "source_backed",
+      "confidence": "medium",
+      "sources": [
+        "world-design-history-ch17"
+      ]
+    }
+  ]
+}
