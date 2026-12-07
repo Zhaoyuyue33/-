@@ -1,0 +1,59 @@
+{
+  "topics": {
+    "count": 1,
+    "items": [
+      {
+        "id": "topic-mass-production",
+        "title": "流水线生产如何改变设计物的形态与生产逻辑",
+        "status": "active",
+        "members": [
+          "units/persons/henry-ford",
+          "units/works/model-t"
+        ],
+        "file": "topics/mass-production-and-design.md"
+      }
+    ]
+  },
+  "themes": {
+    "count": 1,
+    "items": [
+      {
+        "id": "theme-standardization",
+        "title": "标准化作为现代设计的核心问题群",
+        "status": "active",
+        "members": [
+          "topic-mass-production"
+        ],
+        "file": "themes/standardization.md"
+      }
+    ]
+  },
+  "dimensions": {
+    "count": 1,
+    "items": [
+      {
+        "id": "dimension-production",
+        "title": "生产组织轴",
+        "status": "active",
+        "members": [
+          "theme-standardization"
+        ],
+        "file": "dimensions/production-axis.md"
+      }
+    ]
+  },
+  "domains": {
+    "count": 1,
+    "items": [
+      {
+        "id": "domain-modern-design",
+        "title": "现代设计知识的形成机制",
+        "status": "active",
+        "members": [
+          "dimension-production"
+        ],
+        "file": "domains/modern-design-knowledge.md"
+      }
+    ]
+  }
+}
