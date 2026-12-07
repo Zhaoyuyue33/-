@@ -1,0 +1,9 @@
+sources:
+  world-design-history-ch17:
+    kind: text
+    path: 02-sources/world-design-history-ch17/full.md
+    original_path: 02-sources/world-design-history-ch17/origin.pdf
+    work_id: world-design-history
+    independence_group: book_world-design-history
+    status: active
+    note: 教学示例来源；正文为《世界设计史》第17章的节选转写（L88–99）
