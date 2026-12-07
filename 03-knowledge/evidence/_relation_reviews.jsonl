@@ -1,0 +1,1 @@
+{"fingerprint": "684239ecb0316233", "verdict": "supported", "reviewed": true, "method": "LLM_semantic_reading", "basis": "L88–91 明确福特为制造商，Model T 为其公司产品", "reason": "predicate creator_of 的 domain=person / range=work|building 匹配；原文支持", "assertion": "亨利·福特 --creator_of→ T 型车"}
