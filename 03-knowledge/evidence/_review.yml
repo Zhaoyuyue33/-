@@ -1,0 +1,52 @@
+{
+  "evd-henry-ford-001": {
+    "claim_ids": [
+      "claim-7e2bf3fc54926cf1"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "逐字阅读证据行，直接支持对应字段陈述"
+  },
+  "evd-henry-ford-002": {
+    "claim_ids": [
+      "claim-0f1fe3ed4a3a7eeb"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "逐字阅读证据行，直接支持对应字段陈述"
+  },
+  "evd-henry-ford-003": {
+    "claim_ids": [
+      "claim-bc842202d1602213"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "逐字阅读证据行，直接支持对应字段陈述"
+  },
+  "evd-model-t-001": {
+    "claim_ids": [
+      "claim-65dc15a0c4ec285b"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "逐字阅读证据行，直接支持对应字段陈述"
+  },
+  "evd-model-t-002": {
+    "claim_ids": [
+      "claim-537f90247eb96750"
+    ],
+    "stance": "supports",
+    "support_review": "confirmed",
+    "reviewed": true,
+    "review_method": "LLM_semantic_reading",
+    "note": "逐字阅读证据行，直接支持对应字段陈述"
+  }
+}
