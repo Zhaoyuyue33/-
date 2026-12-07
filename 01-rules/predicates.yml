@@ -1,0 +1,229 @@
+# 受控谓词表 — 唯一机器事实源
+# 44 个正向谓词；未列入者不得使用。domain/range 为强制表。
+# inverse 仅作展示，机器去重时按正向边保留一条。
+
+forbidden:
+  - related_to
+  - associated_with
+
+predicates:
+  father:
+    label: 父亲
+    domain: "person"
+    range: "person"
+    forward: true
+  mother:
+    label: 母亲
+    domain: "person"
+    range: "person"
+    forward: true
+  parent:
+    label: 父母
+    domain: "person"
+    range: "person"
+    forward: true
+  spouse:
+    label: 配偶
+    domain: "person"
+    range: "person"
+    forward: true
+  sibling:
+    label: 兄弟姊妹
+    domain: "person"
+    range: "person"
+    forward: true
+  child:
+    label: 子女
+    domain: "person"
+    range: "person"
+    forward: true
+  grandparent:
+    label: 祖父母
+    domain: "person"
+    range: "person"
+    forward: true
+  grandchild:
+    label: 孙辈
+    domain: "person"
+    range: "person"
+    forward: true
+  teacher_of:
+    label: 师承于
+    domain: "person"
+    range: "person"
+    forward: true
+  student_of:
+    label: 受业于
+    domain: "person"
+    range: "person"
+    forward: true
+  collaborator_with:
+    label: 合作于
+    domain: "person"
+    range: "person"
+    forward: true
+  patron_of:
+    label: 赞助
+    domain: "person"
+    range: "person|institution"
+    forward: true
+  member_of:
+    label: 成员身份
+    domain: "person"
+    range: "family|institution"
+    forward: true
+  founder_of:
+    label: 创立
+    domain: "person"
+    range: "institution"
+    forward: true
+  employed_by:
+    label: 受雇于
+    domain: "person"
+    range: "institution"
+    forward: true
+  creator_of:
+    label: 创作者
+    domain: "person"
+    range: "work|building"
+    forward: true
+  commissioner_of:
+    label: 委托人
+    domain: "person|institution"
+    range: "work|building"
+    forward: true
+  owner_of:
+    label: 收藏者
+    domain: "person|institution"
+    range: "work"
+    forward: true
+  collector_of:
+    label: 搜集
+    domain: "person|institution"
+    range: "work"
+    forward: true
+  donor_of:
+    label: 捐赠
+    domain: "person|institution"
+    range: "institution|work"
+    forward: true
+  born_in:
+    label: 出生于
+    domain: "person"
+    range: "place"
+    forward: true
+  died_in:
+    label: 卒于
+    domain: "person"
+    range: "place"
+    forward: true
+  located_in:
+    label: 位于
+    domain: "person|institution|building|work|event"
+    range: "place"
+    forward: true
+  active_in:
+    label: 活动于
+    domain: "person|institution"
+    range: "place"
+    forward: true
+  buried_at:
+    label: 葬于
+    domain: "person"
+    range: "place"
+    forward: true
+  depicts:
+    label: 描绘
+    domain: "work"
+    range: "person|place|concept|event"
+    forward: true
+  represents:
+    label: 表征
+    domain: "work"
+    range: "concept|person"
+    forward: true
+  illustrates:
+    label: 图解
+    domain: "publication|work"
+    range: "concept"
+    forward: true
+  cites:
+    label: 引证
+    domain: "publication|work"
+    range: "publication|work|archive"
+    forward: true
+  defines:
+    label: 定义
+    domain: "term"
+    range: "term|concept"
+    forward: true
+  exemplifies:
+    label: 例证
+    domain: "work|event"
+    range: "concept"
+    forward: true
+  part_of:
+    label: 组成部分
+    domain: "work|building|term|concept"
+    range: "work|building|term|concept|institution"
+    forward: true
+  derives_from:
+    label: 源自
+    domain: "concept|term|work"
+    range: "concept|term|work"
+    forward: true
+  influences:
+    label: 影响
+    domain: "person|work|concept|institution"
+    range: "person|work|concept|institution"
+    forward: true
+  participated_in:
+    label: 参与
+    domain: "person|institution"
+    range: "event"
+    forward: true
+  caused:
+    label: 导致
+    domain: "event|person"
+    range: "event"
+    forward: true
+  preceded:
+    label: 先于
+    domain: "event"
+    range: "event"
+    forward: true
+  contemporaneous_with:
+    label: 同时代
+    domain: "event|person|work"
+    range: "event|person|work"
+    forward: true
+  author_of:
+    label: 著述
+    domain: "person"
+    range: "publication|archive"
+    forward: true
+  published_by:
+    label: 刊行于
+    domain: "publication"
+    range: "institution"
+    forward: true
+  translates:
+    label: 翻译
+    domain: "person|publication"
+    range: "publication"
+    forward: true
+  reviews:
+    label: 评述
+    domain: "publication"
+    range: "work|publication"
+    forward: true
+  corresponded_with:
+    label: 通信于
+    domain: "person"
+    range: "person"
+    forward: true
+  colleague_of:
+    label: 同僚
+    domain: "person"
+    range: "person"
+    forward: true
